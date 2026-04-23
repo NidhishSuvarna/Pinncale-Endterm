@@ -1,0 +1,34 @@
+# Ignore heavy local data
+models/
+data/
+datasets/
+dist/
+build/
+*.pyc
+*.pyo
+*.pyd
+__pycache__/
+.pytest_cache/
+.coverage
+htmlcov/
+.git/
+.gitignore
+.dockerignore
+.venv/
+venv/
+env/
+.env
+.cursor/
+.gemini/
+brain/
+*.log
+*.zip
+*.tar.gz
+*.7z
+# Ignore larger media files if not needed for deployment
+*.mp4
+*.wav
+*.glb
+# Note: Keep the glb files needed for 3D UI unless they are served via CDN
+# But we usually want to serve them via FastAPI static mounting, so we'll 
+# allow specific ones if needed.

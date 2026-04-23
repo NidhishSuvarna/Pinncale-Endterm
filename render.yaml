@@ -1,0 +1,12 @@
+services:
+  - type: web
+    name: pinnacle-forensics
+    runtime: docker
+    envVars:
+      - key: PYTHONUNBUFFERED
+        value: "true"
+      - key: MODEL_DEPLOY_MODE
+        value: "true"  # This will trigger the code to use "Tiny" models
+    plan: free # Can be upgraded to 'starter' or 'pro' if more RAM is needed
+    healthCheckPath: /
+    autoDeploy: true
